@@ -1,6 +1,6 @@
 # Seed catalog
 
-Candidate properties below are unverified. The source column links to a pinned commit.
+These 35 candidates are the seed for a planned catalog of 500 candidates and a benchmark of 200 distinct implementations. Candidate properties below are unverified. The source column links to a pinned commit.
 
 | ID | Contract | Category | Source class | Pinned source | Proposed property |
 | --- | --- | --- | --- | --- | --- |
