@@ -1,5 +1,7 @@
 # Contributing
 
+Help us grow the catalog to 500 candidates and build a benchmark of 200 distinct implementations. Candidate nominations do not need a finished harness. Benchmark-ready entries require pinned source, a reproducible harness, and reviewed properties.
+
 Suggest a contract or correction in an issue or pull request. Include:
 
 - A public repository, full Git commit SHA, and paths to the Rust entry point and Cargo manifest.
