@@ -1,6 +1,6 @@
 # Stellar Smart Contract Benchmark
 
-This **preliminary benchmark** is a starting point for research on Stellar smart contracts written for Soroban. We plan to grow the catalog to **100 distinct contract implementations** so researchers can explore formal verification, model checking, security analysis, and related projects across a wider range of contracts.
+This **preliminary benchmark** is a starting point for research on Stellar smart contracts written for Soroban. We plan to grow the catalog to **500 candidates** and curate **200 distinct implementations** for a reproducible benchmark for formal verification, model checking, and security analysis.
 
 The initial catalog lists **35 candidates from nine public repositories**, including 11 official examples, 10 library examples, and 14 ecosystem components. Each entry links to a specific source revision. Build status, deployment, and proposed properties remain unverified.
 
@@ -37,7 +37,7 @@ The validator checks required fields, unique IDs and source locations, commit an
 
 The unit is a distinct contract implementation. Copies and multiple deployments of the same implementation do not count separately. Related components may qualify when their behavior differs meaningfully. Record their shared family and any dependencies on other contracts. Keep examples separate from ecosystem components and record mainnet use only when the deployment can be tied to the pinned source. Before freezing the manifest, verify redistribution terms, build instructions and dependencies, then deduplicate or group near-identical contracts.
 
-Once the 100-contract benchmark is frozen, use a documented random seed to select 80 for tool development and reserve 20 for the final evaluation. Flag overlap between repository or implementation families and report performance on unfamiliar families separately when possible. No split has been assigned to this seed.
+Benchmark-ready entries require pinned source, a reproducible harness, and reviewed properties. We will use LLMs to help discover and classify candidates and draft harnesses, with researcher review. We will invite Stellar developers, maintainers, and auditors to help validate coverage. Once the 200-contract manifest is frozen, a documented random seed will assign **160 contracts (80%)** to tool development and **40 (20%)** to held-out evaluation. We will run bounded Stateright-TL checks and pursue deeper Lean proofs on a representative subset. Flag overlap between repository or implementation families and report performance on unfamiliar families separately when possible. No split has been assigned to this seed.
 
 See the [contribution guide](CONTRIBUTING.md) to propose a contract, correct an entry, or suggest a property.
 
